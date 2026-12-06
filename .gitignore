@@ -1,0 +1,5 @@
+bin/
+target/
+*.class
+data_smarthome.txt
+test_smarthome.txt
